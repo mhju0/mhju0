@@ -1,9 +1,17 @@
 #!/usr/bin/env bash
-# Gate for the profile README. Usage: scripts/check.sh
+# Gate for the profile README. Usage: scripts/check.sh [--fast]
+# --fast skips the network link check.
 # Checks: README.md structure, every link answers, no private details, banned wording.
 # Prints GATE: PASS on success and GATE: FAIL otherwise.
 set -euo pipefail
 cd "$(dirname "$0")/.."
+FAST=0
+for arg in "$@"; do
+  case "$arg" in
+    --fast) FAST=1 ;;
+    *) echo "usage: scripts/check.sh [--fast]" >&2; exit 2 ;;
+  esac
+done
 trap 'rc=$?; [ "$rc" -eq 0 ] || echo "GATE: FAIL"' EXIT
 
 echo "==> README.md exists and has the expected sections"
@@ -17,6 +25,11 @@ echo "==> no private details or banned wording"
 if grep -nEi 'michaelju0418|01[016789][- ]?[0-9]{3,4}[- ]?[0-9]{4}|[0-9]{6}-[1-4][0-9]{6}|cohort 3|sports briefing' README.md; then
   echo "private detail or banned wording found" >&2
   exit 1
+fi
+
+if [ "$FAST" -eq 1 ]; then
+  echo "GATE: PASS"
+  exit 0
 fi
 
 echo "==> every http(s) link answers below 400"
