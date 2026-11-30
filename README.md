@@ -8,7 +8,7 @@ Portfolio · [English](https://mhju0.github.io/en/) / [한국어](https://mhju0.
 
 ## Projects
 
-**Jobfit**<br>Job-posting recommendations that show why each posting fits.
+**Jobfit**<br>Job postings ranked by how well they fit a résumé or conditions.
 
 [Demo](https://jobfit-dev-143b3.web.app) · Team project · Pre-launch
 
