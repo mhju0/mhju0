@@ -8,21 +8,15 @@ Portfolio · [English](https://mhju0.github.io/en/) / [한국어](https://mhju0.
 
 ## Projects
 
+**Jobfit**<br>Job-posting recommendations that show why each posting fits.
+
+[Demo](https://jobfit-dev-143b3.web.app) · Team project · Pre-launch
+
+---
+
 **Filing Footnote**<br>Read Korean and US company filings in plain language, with every figure traced to its source.
 
 [Code](https://github.com/mhju0/filing-footnote) · [Case study](https://github.com/mhju0/filing-footnote/blob/main/docs/CASE_STUDY.md)
-
----
-
-**Filing Agent**<br>Ask questions about company filings and compare the figures.
-
-[Code](https://github.com/mhju0/filing-agent) · [Recorded demo](https://filing-agent.vercel.app)
-
----
-
-**Filing Digest**<br>Read key financial figures alongside their original filings.
-
-[Code](https://github.com/mhju0/filing-digest) · [Walkthrough](https://mhju0.github.io/filing-digest/)
 
 ---
 
@@ -64,7 +58,7 @@ Portfolio · [English](https://mhju0.github.io/en/) / [한국어](https://mhju0.
 
 **Glass Table**<br>Learn and practice poker, one hand at a time.
 
-[Code](https://github.com/mhju0/glass-table) · TestFlight beta
+[Code](https://github.com/mhju0/glass-table) · [App Store](https://apps.apple.com/kr/app/id6818035006)
 
 ## Contact
 
