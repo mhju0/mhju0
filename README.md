@@ -38,9 +38,9 @@ Portfolio · [English](https://mhju0.github.io/en/) / [한국어](https://mhju0.
 
 ---
 
-**Stock Game**<br>Practice investing in Korean and US stocks with virtual money.
+**Stock Time Machine**<br>Compare a simulated portfolio with the S&P 500 over the same dates.
 
-[Code](https://github.com/mhju0/stock-game) · [Website](https://stock-game-gray.vercel.app)
+[Code](https://github.com/mhju0/stock-game) · [Website](https://stock-game-gray.vercel.app/time-machine)
 
 ---
 
