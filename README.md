@@ -8,27 +8,27 @@ Portfolio · [English](https://mhju0.github.io/en/) / [한국어](https://mhju0.
 
 ## Projects
 
+**Filing Footnote**<br>Korean and US company filings in plain language. Every summary line links back to the filing sentence it came from, and each summary needs my approval.
+
+[Code](https://github.com/mhju0/filing-footnote) · [Case study](https://github.com/mhju0/filing-footnote/blob/main/docs/CASE_STUDY.md)
+
+---
+
+**Mammacare**<br>A baby allergy log with AI meal plans. Code removes recipes with confirmed allergens before the AI plans the meals.
+
+[Project page](https://mhju0.github.io/en/p/mammacare.html) · Team project
+
+---
+
 **JobFit**<br>Job postings ranked by how well they fit your résumé or conditions.
 
 [Demo](https://jobfit-dev-143b3.web.app) · Team project · Pre-launch
 
 ---
 
-**Filing Footnote**<br>Korean and US company filings in plain language. Every summary line links back to the filing sentence it came from.
-
-[Code](https://github.com/mhju0/filing-footnote) · [Case study](https://github.com/mhju0/filing-footnote/blob/main/docs/CASE_STUDY.md)
-
----
-
 **FullCourt**<br>Compare rest days and travel distance for NBA teams.
 
 [Code](https://github.com/mhju0/fullcourt) · [Website](https://fullcourt.fyi)
-
----
-
-**Mammacare**<br>A baby allergy log with AI meal plans.
-
-[Project page](https://mhju0.github.io/en/p/mammacare.html) · Team project
 
 ---
 
